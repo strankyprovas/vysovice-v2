@@ -1,0 +1,753 @@
+<meta charset="utf-8">
+<title>Domy Výšovice – nízkoenergetické rodinné domy u Prostějova</title>
+<meta name="description" content="Zděné nízkoenergetické rodinné domy 4+kk ve Výšovicích, 10 km od centra Prostějova. Situační plán, ceník a aktuální dostupnost domů.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* LIGHT ONLY — architektonický prémiový styl */
+:root{
+  --bone:#F4F0E7; --paper:#FBF9F3; --white:#FFFFFF; --sand:#EBE4D4; --stone:#E2DAC8;
+  --ink:#1A1813; --ink2:#6A6352; --line:#E3DCCB;
+  --brass:#A9803F; --brass-d:#8A6630; --brass-bg:#F0E7D4;
+  --sage:#5E6F4E; --sage-bg:#E9EDE0;
+  --free:#4E8C5A; --free-bg:#E4F0E5; --resv:#C4912C; --resv-bg:#F6ECD4; --sold:#A05548; --sold-bg:#EFE0DC;
+  --maxw:1920px;
+  --fd:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+  --fb:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --fs:Georgia,"Times New Roman",serif;
+  --sh:0 2px 5px rgba(26,24,19,.05),0 16px 44px rgba(26,24,19,.08);
+  --sh-lg:0 40px 90px rgba(26,24,19,.14);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{background:var(--bone);color:var(--ink);font-family:var(--fb);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+svg{display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+h1,h2,h3{font-family:var(--fd);font-weight:800;letter-spacing:-.03em;line-height:1;text-wrap:balance}
+.serif{font-family:var(--fs);font-style:italic;font-weight:400;letter-spacing:0}
+.eye{font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;font-weight:700;color:var(--brass-d)}
+.muted{color:var(--ink2)}
+::selection{background:var(--brass-bg)}
+
+.btn{display:inline-flex;align-items:center;gap:.55em;font-weight:700;font-size:.95rem;padding:.95em 1.7em;border-radius:3px;transition:.22s}
+.btn-d{background:var(--ink);color:var(--bone)}.btn-d:hover{background:#000;transform:translateY(-2px);box-shadow:var(--sh)}
+.btn-b{background:var(--brass);color:#fff}.btn-b:hover{background:var(--brass-d);transform:translateY(-2px);box-shadow:var(--sh)}
+.btn-g{border:1.5px solid var(--ink);color:var(--ink)}.btn-g:hover{background:var(--ink);color:var(--bone);transform:translateY(-2px)}
+
+/* text scaling na velkych monitorech (strop 1920) */
+@media (min-width:1500px){html{font-size:16.5px}}
+@media (min-width:1700px){html{font-size:17.2px}}
+@media (min-width:1920px){html{font-size:18px}}
+/* page frame */
+.page{background:var(--bone)}
+/* topbar */
+.top{background:var(--ink);color:var(--bone);font-size:.78rem;letter-spacing:.04em;text-align:center;padding:9px 12px}
+.top b{color:var(--brass)}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bone) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:22px;height:74px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mk{width:40px;height:40px;flex:0 0 auto}
+.brand .nm{font-family:var(--fd);font-weight:800;letter-spacing:.02em;line-height:1.08}
+.brand .nm b{display:block;font-size:1.12rem;line-height:1.05}
+.brand .nm span{display:block;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);font-weight:700;white-space:nowrap;margin-top:4px}
+.nav{display:flex;gap:22px;margin-left:8px;flex-shrink:0}
+.nav a{font-size:.9rem;font-weight:600;color:var(--ink2);position:relative;padding:4px 0;transition:.2s;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-3px;height:2px;background:var(--brass);transition:right .25s}
+.nav a:hover{color:var(--ink)}.nav a:hover::after{right:0}
+.hdr .cta{margin-left:auto;display:flex;align-items:center;gap:14px;flex-shrink:0}
+.hdr .tel{font-weight:700;font-size:.9rem;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.hdr .tel svg{width:16px;height:16px;stroke:var(--brass-d);fill:none;stroke-width:2}
+@media (max-width:1150px){.hdr .tel{display:none}}@media (max-width:980px){.nav{display:none}}
+
+/* HERO — full-bleed foto */
+.burger{display:none;width:44px;height:44px;border-radius:8px;place-items:center;background:var(--cream);flex:0 0 auto}
+.burger svg{width:24px;height:24px;stroke:var(--ink);stroke-width:2;fill:none}
+@media (max-width:980px){.burger{display:grid}}
+.mnav{position:fixed;inset:0;background:var(--bone);z-index:80;display:none;flex-direction:column;padding:20px clamp(22px,6vw,40px) 36px;overflow-y:auto}
+.mnav.open{display:flex}
+.mnav-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
+.mnav-top .brand{display:flex;align-items:center;gap:11px}
+.mnav-top .mk{width:40px;height:40px}
+.mnav-top .nm b{font-family:var(--fd);font-weight:800;font-size:1.1rem}
+.mnav-x{width:44px;height:44px;display:grid;place-items:center;border-radius:8px;background:var(--cream)}
+.mnav-x svg{width:24px;height:24px;stroke:var(--ink);stroke-width:2;fill:none}
+.mnav-links{display:flex;flex-direction:column}
+.mnav-links a{font-family:var(--fd);font-weight:800;font-size:1.5rem;letter-spacing:-.02em;color:var(--ink);padding:16px 0;border-bottom:1px solid var(--line)}
+.mnav-tel{margin-top:24px;font-weight:700;font-size:1.15rem;color:var(--brass-d)}
+.mnav-cta{margin-top:18px;justify-content:center}
+.hero{position:relative;min-height:clamp(580px,84vh,840px);display:flex;align-items:center;overflow:hidden;isolation:isolate;max-width:var(--maxw);margin:0 auto}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.hero-wash{position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg,var(--bone) 0%,var(--bone) 22%,color-mix(in srgb,var(--bone) 80%,transparent) 46%,color-mix(in srgb,var(--bone) 22%,transparent) 72%,transparent 100%),
+             linear-gradient(to bottom,transparent 68%,var(--bone))}
+.hero .wrap{width:100%;padding:clamp(40px,7vh,96px) clamp(18px,4vw,48px)}
+.hero .eye{display:flex;align-items:center;gap:11px;margin-bottom:24px}
+.hero .eye::before{content:"";width:34px;height:1.5px;background:var(--brass)}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.7rem);letter-spacing:-.035em;margin-bottom:22px;max-width:16ch}
+.hero h1 .serif{color:var(--brass-d)}
+.hero .lead{font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--ink2);max-width:28em;margin-bottom:30px}
+.hero .row{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:34px}
+.hero .facts{display:flex;gap:30px;flex-wrap:wrap}
+.hero .fact{border-left:2px solid var(--brass);padding-left:16px}
+.hero .fact .n{font-family:var(--fd);font-weight:800;font-size:1.9rem;letter-spacing:-.03em;line-height:1}
+.hero .fact .n em{font-style:normal;color:var(--brass-d)}
+.hero .fact small{color:var(--ink2);font-size:.8rem;display:block;margin-top:5px}
+.hero-badge{position:absolute;right:clamp(18px,4vw,48px);bottom:26px;z-index:1;background:color-mix(in srgb,var(--bone) 92%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:6px;padding:13px 17px;box-shadow:var(--sh)}
+.hero-badge b{font-family:var(--fd);font-weight:800;font-size:.95rem;display:block}
+.hero-badge small{color:var(--ink2);font-size:.75rem}
+.hero-badge .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--free);margin-right:6px}
+@media (max-width:720px){.hero-wash{background:linear-gradient(to bottom,color-mix(in srgb,var(--bone) 66%,transparent),color-mix(in srgb,var(--bone) 86%,transparent) 55%,var(--bone))}.hero h1{max-width:100%}.hero-badge{display:none}}
+
+/* USP strip */
+.usp{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.usp .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.usp .c{display:flex;align-items:center;gap:13px;padding:24px 22px;border-right:1px solid var(--line)}
+.usp .c:last-child{border-right:0}
+.usp svg{width:30px;height:30px;stroke:var(--brass-d);fill:none;stroke-width:1.5;flex:0 0 auto}
+.usp b{font-family:var(--fd);font-weight:800;font-size:.98rem;display:block;letter-spacing:-.01em}
+.usp small{color:var(--ink2);font-size:.8rem}
+@media (max-width:860px){.usp .wrap{grid-template-columns:1fr 1fr}.usp .c{border-bottom:1px solid var(--line)}.usp .c:nth-child(odd){border-right:1px solid var(--line)}}@media (max-width:600px){.usp .wrap{grid-template-columns:1fr}.usp .c{border-right:0!important}}
+
+/* section */
+.sec{padding:clamp(56px,7vw,104px) 0}
+.sh{margin-bottom:42px;max-width:40em}
+.sh .eye{margin-bottom:14px}
+.sh h2{font-size:clamp(2rem,4vw,3.3rem);letter-spacing:-.03em}
+.sh p{color:var(--ink2);margin-top:16px;font-size:1.06rem}
+
+/* SITUATION PLAN */
+.plan{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.plan .grid{display:grid;grid-template-columns:1.45fr .9fr;gap:clamp(22px,3vw,44px);align-items:start}
+.plan-map{background:var(--white);border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:var(--sh);position:relative}
+.plan-map svg{width:100%;height:auto;display:block}
+.plot{cursor:pointer;transition:.18s}
+.plot rect.lot{stroke:#fff;stroke-width:1.5;transition:.18s}
+.plot:hover rect.lot{filter:brightness(1.06)}
+.plot.sel rect.lot{stroke:var(--ink);stroke-width:3}
+.plot text{font-family:var(--fd);font-weight:800;font-size:13px;fill:#fff;pointer-events:none}
+.plan-legend{display:flex;gap:18px;flex-wrap:wrap;padding:14px 18px;border-top:1px solid var(--line);background:var(--paper)}
+.plan-legend span{display:flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600}
+.plan-legend i{width:13px;height:13px;border-radius:3px}
+/* detail panel */
+.plan-detail{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(22px,2.4vw,32px);box-shadow:var(--sh);position:sticky;top:94px}
+.pd-status{display:inline-flex;align-items:center;gap:7px;font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.pd-status i{width:9px;height:9px;border-radius:50%}
+.plan-detail h3{font-size:1.9rem;letter-spacing:-.03em;margin-bottom:4px}
+.plan-detail .disp{color:var(--brass-d);font-weight:700;font-size:.95rem;margin-bottom:20px}
+.pd-rows{display:flex;flex-direction:column;gap:0;margin-bottom:22px}
+.pd-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.pd-row span{color:var(--ink2)}.pd-row b{font-family:var(--fd);font-weight:800}
+.pd-price{font-family:var(--fd);font-weight:800;font-size:1.7rem;margin:4px 0 18px;letter-spacing:-.02em}
+.pd-price small{font-size:.82rem;color:var(--ink2);font-weight:400}
+.plan-detail .btn{width:100%;justify-content:center}
+.plan-hint{font-size:.82rem;color:var(--ink2);margin-top:14px;text-align:center}
+@media (max-width:900px){.plan .grid{grid-template-columns:1fr}.plan-detail{position:static}}
+
+/* HOUSES table/cards */
+.houses{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,22px)}
+@media (max-width:960px){.houses{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.houses{grid-template-columns:1fr}}
+.hcard{background:var(--white);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:.22s;display:flex;flex-direction:column}
+.hcard:hover{transform:translateY(-5px);box-shadow:var(--sh-lg);border-color:var(--brass)}
+.hcard .vis{aspect-ratio:16/10;position:relative;overflow:hidden;background:linear-gradient(180deg,#E7E1D3,#D9CFB8 55%,#CFC2A6 55%,#C7B99B)}
+.hcard .bdg{position:absolute;top:12px;left:12px;font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:5px 10px;border-radius:999px;display:inline-flex;align-items:center;gap:6px}
+.hcard .bdg i{width:8px;height:8px;border-radius:50%}
+.hcard .no{position:absolute;right:14px;bottom:10px;font-family:var(--fd);font-weight:800;font-size:2.4rem;color:rgba(26,24,19,.16);letter-spacing:-.04em}
+.hcard .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:3px;flex:1}
+.hcard h3{font-size:1.2rem}.hcard .disp{color:var(--brass-d);font-weight:700;font-size:.88rem;margin-bottom:12px}
+.hcard .params{display:flex;gap:16px;flex-wrap:wrap;font-size:.82rem;color:var(--ink2);margin-bottom:14px}
+.hcard .params b{color:var(--ink);font-family:var(--fd)}
+.hcard .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px}
+.hcard .pr{font-family:var(--fd);font-weight:800;font-size:1.15rem}
+.hcard .pr small{display:block;font-size:.66rem;color:var(--ink2);font-weight:400}
+.hcard .go{font-size:.82rem;font-weight:700;color:var(--brass-d);display:inline-flex;gap:6px;align-items:center}
+.hcard.na{opacity:.72}
+
+/* LOCATION */
+.loc{background:var(--sage-bg)}
+.loc .eye{margin-bottom:16px}
+.loc .pt div{line-height:1.3}
+.loc .pt b{margin-bottom:3px;line-height:1.2}
+.loc .pt small{line-height:1.35;display:block}
+
+.loc .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,60px);align-items:center}
+.loc h2{font-size:clamp(2rem,4vw,3.3rem);letter-spacing:-.03em;margin-bottom:18px}
+.loc h2 .serif{color:var(--sage)}
+.loc p{color:var(--ink2);margin-bottom:24px;max-width:32em}
+.loc .pts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.loc .pt{display:flex;gap:12px;align-items:flex-start}
+.loc .pt svg{width:24px;height:24px;stroke:var(--sage);fill:none;stroke-width:1.7;flex:0 0 auto;margin-top:2px}
+.loc .pt b{font-family:var(--fd);font-size:.96rem;display:block}.loc .pt small{color:var(--ink2);font-size:.82rem}
+.loc-map{aspect-ratio:1/1;border-radius:8px;overflow:hidden;box-shadow:var(--sh-lg);background:var(--white);border:1px solid var(--line);position:relative}
+.loc-map svg{width:100%;height:100%}
+.loc-map .tag{position:absolute;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:7px 12px;font-size:.78rem;font-weight:700;box-shadow:var(--sh)}
+@media (max-width:860px){.loc .grid{grid-template-columns:1fr}.loc-map{order:-1;aspect-ratio:3/2}}
+
+/* STANDARDS */
+.std{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,22px)}
+@media (max-width:860px){.std{grid-template-columns:1fr}}
+.stdc{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(24px,2.4vw,32px)}
+.stdc .ic{width:52px;height:52px;border-radius:8px;background:var(--brass-bg);display:grid;place-items:center;margin-bottom:18px}
+.stdc .ic svg{width:26px;height:26px;stroke:var(--brass-d);fill:none;stroke-width:1.6}
+.stdc h3{font-size:1.25rem;margin-bottom:10px}
+.stdc ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px}
+.stdc li{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;color:var(--ink2)}
+.stdc li svg{width:16px;height:16px;stroke:var(--brass-d);stroke-width:2.6;fill:none;flex:0 0 auto;margin-top:4px}
+
+/* FINANCE / statement */
+.fin{background:var(--ink);color:var(--bone)}
+.fin .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(26px,4vw,60px);align-items:center;padding:clamp(48px,6vw,96px) 0}
+.fin .eye{color:var(--brass)}
+.fin h2{font-size:clamp(2rem,4vw,3.4rem);letter-spacing:-.03em;margin:14px 0 18px;color:var(--bone)}
+.fin h2 .serif{color:var(--brass)}
+.fin p{opacity:.82;max-width:32em;margin-bottom:26px}
+.fin .box{background:color-mix(in srgb,#fff 6%,transparent);border:1px solid color-mix(in srgb,#fff 13%,transparent);border-radius:10px;padding:clamp(24px,3vw,38px)}
+.fin .box .big{font-family:var(--fd);font-weight:800;font-size:clamp(2.4rem,4vw,3.4rem);color:var(--brass);letter-spacing:-.03em}
+.fin .box p{margin:10px 0 0;opacity:.8;font-size:.92rem}
+.fin .box hr{border:0;border-top:1px solid color-mix(in srgb,#fff 13%,transparent);margin:22px 0}
+@media (max-width:820px){.fin .grid{grid-template-columns:1fr}}
+
+/* CONTACT */
+.ct .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(26px,4vw,56px)}
+.ct .eye{margin-bottom:14px}
+.ct h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.03em;margin-bottom:16px;line-height:1.05}
+.ct h2 .serif{color:var(--brass-d)}
+.ct .lead{color:var(--ink2);margin-bottom:26px;max-width:30em}
+.ct .info{display:flex;flex-direction:column;gap:16px}
+.ct .info>a,.ct .info>div{display:flex;gap:13px;align-items:flex-start;font-weight:600}
+.ct .info>a>div,.ct .info>div>div{display:block}
+.ct .info svg{width:22px;height:22px;stroke:var(--brass-d);fill:none;stroke-width:1.8;flex:0 0 auto;margin-top:1px}
+.ct .info small{display:block;font-weight:400;color:var(--ink2);font-size:.8rem;margin-top:3px;line-height:1.35}
+.form{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:clamp(24px,3vw,38px);box-shadow:var(--sh)}
+.form .fr{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.form label{display:block;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2);margin-bottom:6px}
+.form input,.form select,.form textarea{width:100%;padding:.85em 1em;border:1.5px solid var(--line);border-radius:5px;background:var(--paper);font-family:inherit;font-size:.95rem;color:var(--ink)}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--brass)}
+.form .full{margin-bottom:14px}
+.form .btn{width:100%;justify-content:center;margin-top:4px}
+.form small{display:block;margin-top:12px;color:var(--ink2);font-size:.76rem}
+@media (max-width:820px){.ct .grid{grid-template-columns:1fr}.form .fr{grid-template-columns:1fr}}
+
+/* FOOTER */
+.ft .about{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.ft .fbrand{display:flex;align-items:center;gap:12px}
+.ft .fbrand .nm{font-family:var(--fd);font-weight:800;line-height:1.08}
+.ft .fbrand .nm b{display:block;font-size:1.18rem;color:var(--bone)}
+.ft .fbrand .nm span{display:block;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:#9b9382;font-weight:700;white-space:nowrap;margin-top:4px}
+.ft .about p{color:#b4ac9a;font-size:.92rem;max-width:30em;margin:0;line-height:1.6}
+.ft .fdev{display:flex;flex-direction:column;gap:9px}
+.ft .fdev .dl{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#8a8372;font-weight:700}
+.ft-logo{display:inline-block;background:#fff;border-radius:8px;padding:10px 15px}
+.ft-logo img{height:26px;display:block}
+.ft{background:#141210;color:var(--bone);padding:clamp(44px,5vw,66px) 0 28px}
+.ft .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:34px;padding-bottom:36px;border-bottom:1px solid rgba(244,240,231,.14)}
+.ft .brand .nm b{color:var(--bone)}.ft .brand .nm span{color:#9b9382}
+.ft .about p{color:#b4ac9a;font-size:.9rem;max-width:26em;margin-top:16px}
+.ft h4{font-family:var(--fd);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin-bottom:14px}
+.ft a,.ft .li{display:block;color:#b4ac9a;font-size:.9rem;padding:5px 0;transition:.18s}
+.ft a:hover{color:#fff;padding-left:4px}
+.ft .bot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px}
+.ft .bot small{color:#8a8372;font-size:.8rem}
+@media (max-width:760px){.ft .cols{grid-template-columns:1fr 1fr}.ft .about{grid-column:1/-1}}
+
+.hcard .vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.hcard:hover .vis img{transform:scale(1.05)}
+.hcard .no{color:rgba(255,255,255,.82);text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.std-banner{position:relative;border-radius:10px;overflow:hidden;margin-bottom:30px;aspect-ratio:21/8;box-shadow:var(--sh-lg)}
+.std-banner img{width:100%;height:100%;object-fit:cover}
+.std-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(26,24,19,.6),transparent 56%)}
+.std-banner .cap{position:absolute;left:clamp(20px,3vw,34px);bottom:22px;z-index:1;color:#fff}
+.std-banner .cap b{font-family:var(--fd);font-weight:800;font-size:clamp(1.3rem,2.4vw,1.9rem);display:block;letter-spacing:-.02em}
+.std-banner .cap span{font-size:.86rem;opacity:.9}
+.ft-logo{display:inline-block;background:#fff;border-radius:7px;padding:10px 15px;margin-top:8px}
+.ft-logo img{height:28px;display:block}
+@media (max-width:640px){.std-banner{aspect-ratio:16/10}}
+.viz{padding-top:clamp(56px,7vw,100px);padding-bottom:clamp(36px,4vw,56px)}
+.viz .sh{margin-bottom:28px}
+.kb{position:relative;height:clamp(420px,64vh,680px);overflow:hidden;background:#15130d;border-radius:0;max-width:var(--maxw);margin:0 auto}
+.kb-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:kbfade 40s infinite;will-change:opacity,transform}
+.kb-slide:nth-child(1){animation-delay:0s}.kb-slide:nth-child(2){animation-delay:4s}.kb-slide:nth-child(3){animation-delay:8s}.kb-slide:nth-child(4){animation-delay:12s}.kb-slide:nth-child(5){animation-delay:16s}.kb-slide:nth-child(6){animation-delay:20s}.kb-slide:nth-child(7){animation-delay:24s}.kb-slide:nth-child(8){animation-delay:28s}.kb-slide:nth-child(9){animation-delay:32s}.kb-slide:nth-child(10){animation-delay:36s}
+@keyframes kbfade{0%{opacity:0;transform:scale(1.14)}2%{opacity:1}8%{opacity:1}10.5%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+.kb::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(21,19,13,.55),transparent 42%);pointer-events:none;z-index:1}
+.kb-cap{position:absolute;left:clamp(20px,4vw,52px);bottom:clamp(20px,4vw,44px);z-index:2;color:#fff;max-width:30em}
+.kb-cap .eye{color:var(--brass);margin-bottom:10px}
+.kb-cap h3{font-family:var(--fd);font-weight:800;font-size:clamp(1.6rem,3vw,2.6rem);letter-spacing:-.02em;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.kb-cap p{opacity:.92;margin-top:8px;text-shadow:0 2px 16px rgba(0,0,0,.5)}
+.kb-badge{position:absolute;top:18px;right:clamp(18px,4vw,40px);z-index:2;background:rgba(21,19,13,.5);backdrop-filter:blur(6px);color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 15px;font-size:.78rem;font-weight:700;display:flex;align-items:center;gap:8px}
+.kb-badge i{width:8px;height:8px;border-radius:50%;background:#E05B4A;animation:kbpulse 1.6s infinite}
+@keyframes kbpulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.kb-slide{animation:none}.kb-slide:nth-child(1){opacity:1}.kb-badge i{animation:none}}
+.d3{background:var(--bone)}
+.d3-stage{position:relative;background:radial-gradient(120% 90% at 50% 10%,#F1ECDE,#E4DCC9);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--sh-lg);padding:clamp(8px,2vw,26px)}
+.d3-stage svg{width:100%;height:auto;display:block;filter:drop-shadow(0 34px 44px rgba(26,24,19,.14))}
+.iso-house{cursor:pointer;transition:transform .16s ease}
+.iso-house:hover{transform:translateY(-9px)}
+.iso-house:hover polygon{filter:brightness(1.09)}
+.iso-house polygon{stroke:rgba(255,255,255,.55);stroke-width:.6;stroke-linejoin:round}
+.d3-legend{display:flex;gap:20px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.d3-legend span{display:flex;align-items:center;gap:8px;font-size:.84rem;font-weight:600}
+.d3-legend i{width:13px;height:13px;border-radius:3px}
+.d3-tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bone);border-radius:8px;padding:9px 13px;font-size:.82rem;opacity:0;transform:translate(-50%,-135%);transition:opacity .14s;white-space:nowrap;z-index:5;box-shadow:var(--sh)}
+.d3-tip b{color:#fff;font-family:var(--fd)}
+.d3-tip .st{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+img{max-width:100%}
+.hs{display:inline}
+@media (max-width:980px){.hero h1{font-size:clamp(2.1rem,8.4vw,3.6rem);max-width:100%}}
+@media (max-width:600px){
+  .top{font-size:.66rem;letter-spacing:0;padding:8px 10px}
+  .hdr .wrap{gap:10px;height:64px}
+  .brand .mk{width:34px;height:34px}
+  .brand .nm b{font-size:.96rem}
+  .brand .nm span{display:none}
+  .hdr .cta{gap:8px}
+  .hdr .cta .btn{padding:.68em 1.05em;font-size:.82rem}
+  .hs{display:none}
+  .hero{min-height:auto}
+  .hero .wrap{padding-top:38px;padding-bottom:40px}
+  .hero h1{font-size:2.1rem}
+  .hero .lead{font-size:1rem}
+  .hero .facts{gap:14px;flex-direction:column;align-items:flex-start}
+  .hero .fact{padding-left:12px}
+  .hero .fact .n{font-size:1.4rem}
+  .hero .row .btn{padding:.85em 1.3em;font-size:.9rem}
+  .sh h2{font-size:1.9rem}
+  .viz .kb{height:46vh;min-height:300px}
+  .kb-cap h3{font-size:1.5rem}
+  .kb-badge{font-size:.7rem;padding:6px 11px;top:12px;right:12px}
+  .d3-stage{padding:6px}
+  .plan-detail{top:auto}
+  .fin .box .big{font-size:2.2rem}
+  .ct h2,.loc h2,.res h2,.spot h2{font-size:1.9rem}
+}
+@media (max-width:420px){
+  .hero h1{font-size:1.9rem}
+  .hero h1 .sm,.hero .facts .fact:nth-child(3){white-space:normal}
+}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}*{scroll-behavior:auto!important}}
+</style>
+
+<main class="page">
+<div class="top">IV. etapa v prodeji &bull; <b>5 domů z 8 ještě volných</b> &bull; Klidná lokalita 10 km od centra Prostějova</div>
+
+<header class="hdr"><div class="wrap">
+  <a href="#" class="brand">
+    <svg class="mk" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="6" fill="#1A1813"/><path d="M12 26 24 15l12 11v9a1 1 0 0 1-1 1h-7v-8h-8v8h-7a1 1 0 0 1-1-1z" fill="none" stroke="#A9803F" stroke-width="2.2" stroke-linejoin="round"/></svg>
+    <span class="nm"><b>Domy Výšovice</b><span>Progress Project</span></span>
+  </a>
+  <nav class="nav">
+    <a href="#vizualizace">Vizualizace</a><a href="#model">3D&nbsp;model</a><a href="#domy">Domy&nbsp;a&nbsp;ceník</a><a href="#lokalita">Lokalita</a><a href="#kontakt">Kontakt</a>
+  </nav>
+  <div class="cta">
+    <a href="tel:+420777619939" class="tel"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a14 14 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+420 777 619 939</a>
+    <a href="#kontakt" class="btn btn-b"><span class="hs">Nezávazná&nbsp;</span>poptávka</a><button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</div></header>
+<div class="mnav" id="mnav">
+  <div class="mnav-top">
+    <span class="brand"><svg class="mk" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="6" fill="#1A1813"/><path d="M12 26 24 15l12 11v9a1 1 0 0 1-1 1h-7v-8h-8v8h-7a1 1 0 0 1-1-1z" fill="none" stroke="#A9803F" stroke-width="2.2" stroke-linejoin="round"/></svg><span class="nm"><b>Domy Výšovice</b></span></span>
+    <button class="mnav-x" id="mnavX" aria-label="Zavřít"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <nav class="mnav-links">
+    <a href="#vizualizace">Vizualizace</a><a href="#model">3D model</a><a href="#plan">Situační plán</a><a href="#domy">Domy a ceník</a><a href="#lokalita">Lokalita</a><a href="#standardy">Standardy</a><a href="#kontakt">Kontakt</a>
+  </nav>
+  <a href="tel:+420777619939" class="mnav-tel">+420 777 619 939</a>
+  <a href="#kontakt" class="btn btn-b mnav-cta">Nezávazná poptávka</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"><img src="img/viz-01.jpg" alt="Vizualizace rezidenční čtvrti Domy Výšovice"></div>
+  <div class="hero-wash"></div>
+  <div class="wrap">
+    <div class="eye">IV. etapa rodinných domů &bull; Výšovice u Prostějova</div>
+    <h1>Nízkoenergetický domov <span class="serif">na dosah</span> Prostějova</h1>
+    <p class="lead">Zděné rodinné domy 4+kk v klidné lokalitě se skvělou dostupností do města. Kvalitní standard už v základu, možnost upravit si dům podle sebe a nízké náklady na bydlení.</p>
+    <div class="row">
+      <a href="#plan" class="btn btn-d">Prohlédnout situační plán
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#domy" class="btn btn-g">Domy a ceník</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="n">8</div><small>rodinných domů</small></div>
+      <div class="fact"><div class="n">4+kk</div><small>dispozice, 104 m²</small></div>
+      <div class="fact"><div class="n">od <em>5,49</em> mil.</div><small>Kč včetně pozemku</small></div>
+    </div>
+  </div>
+  <div class="hero-badge"><b><span class="dot"></span>5 domů volných</b><small>IV. etapa projektu</small></div>
+</section>
+
+<!-- USP -->
+<section class="usp"><div class="wrap">
+  <div class="c"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><div><b>Zděné domy</b><small>keramické bloky tl. 500 mm</small></div></div>
+  <div class="c"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 21v-2M5 12H3M21 12h-3M6 6l2 2M18 6l-2 2"/><circle cx="12" cy="13" r="4"/></svg><div><b>Nízkoenergetické</b><small>nízké náklady na bydlení</small></div></div>
+  <div class="c"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 20V9"/></svg><div><b>Prostorné pozemky</b><small>870–943 m², výhodná orientace</small></div></div>
+  <div class="c"><svg viewBox="0 0 24 24"><path d="m12 20 7-14H5z"/><path d="M9 6l3 6 3-6"/></svg><div><b>Úpravy na míru</b><small>tři varianty dokončení</small></div></div>
+</div></section>
+
+<!-- VIZUALIZACE (cinematic) -->
+<section class="viz" id="vizualizace">
+  <div class="wrap"><div class="sh rv"><div class="eye">Vizualizace projektu</div><h2>Podívejte se, jak budete bydlet</h2>
+    <p>Exteriéry, zahrady i interiéry domů ve Výšovicích v plynulé filmové prohlídce.</p></div></div>
+  <div class="kb rv">
+    <div class="kb-slide" style="background-image:url(img/viz-01.jpg)"></div>
+    <div class="kb-slide" style="background-image:url(img/viz-02.jpg)"></div>
+    <div class="kb-slide" style="background-image:url(img/viz-04.jpg)"></div>
+    <div class="kb-slide" style="background-image:url(img/viz-05.jpg)"></div>
+    <div class="kb-slide" style="background-image:url(img/viz-03.jpg)"></div>
+    <div class="kb-slide" style="background-image:url(img/viz-06.jpg)"></div>
+    <div class="kb-slide" style="background-image:url(img/viz-08.jpg)"></div>
+    <div class="kb-slide" style="background-image:url(img/viz-09.jpg)"></div>
+    <div class="kb-slide" style="background-image:url(img/viz-10.jpg)"></div>
+    <div class="kb-slide" style="background-image:url(img/viz-13.jpg)"></div>
+    <div class="kb-badge"><i></i>Vizualizace projektu</div>
+    <div class="kb-cap"><div class="eye">Domy Výšovice</div><h3>Moderní bydlení v zeleni</h3><p>Exteriéry · zahrady · interiéry · letecký pohled na areál</p></div>
+  </div>
+</section>
+
+<!-- 3D MODEL -->
+<section class="d3 sec" id="model"><div class="wrap">
+  <div class="sh rv"><div class="eye">3D vizualizace areálu</div><h2>Projděte si projekt v prostoru</h2>
+    <p>Prostorový model celého areálu s rozmístěním domů a jejich aktuální dostupností. Najeďte na dům pro rychlý přehled, kliknutím zobrazíte detail s cenou a parametry.</p></div>
+  <div class="d3-stage rv" id="isoStage">
+    <svg id="isoSvg" aria-label="3D model areálu Domy Výšovice"></svg>
+    <div class="d3-tip" id="isoTip"></div>
+  </div>
+  <div class="d3-legend rv">
+    <span><i style="background:var(--free)"></i>Volný</span>
+    <span><i style="background:var(--resv)"></i>Rezervace</span>
+    <span><i style="background:var(--sold)"></i>Prodáno</span>
+    <span style="color:var(--ink2);font-weight:500">Kliknutím na dům zobrazíte detail ↓</span>
+  </div>
+</div></section>
+
+<!-- SITUATION PLAN -->
+<section class="plan sec" id="plan"><div class="wrap">
+  <div class="sh rv"><div class="eye">Interaktivní situační plán</div><h2>Vyberte si svůj dům</h2>
+    <p>Klikněte na pozemek v plánu a zobrazí se detail domu — dispozice, výměra, cena i aktuální dostupnost. Stav domů průběžně aktualizujeme.</p></div>
+  <div class="grid">
+    <div class="plan-map rv">
+      <svg id="siteSvg" viewBox="0 0 760 460" aria-label="Situační plán Domy Výšovice"></svg>
+      <div class="plan-legend">
+        <span><i style="background:var(--free)"></i>Volný</span>
+        <span><i style="background:var(--resv)"></i>Rezervace</span>
+        <span><i style="background:var(--sold)"></i>Prodáno</span>
+        <span style="margin-left:auto;color:var(--ink2);font-weight:500">Zeleň &bull; komunikace &bull; 8 pozemků</span>
+      </div>
+    </div>
+    <div class="plan-detail rv" id="planDetail"><!-- JS --></div>
+  </div>
+</div></section>
+
+<!-- HOUSES / CENÍK -->
+<section class="sec" id="domy"><div class="wrap">
+  <div class="sh rv"><div class="eye">Nabídka a ceník</div><h2>Domy a jejich parametry</h2>
+    <p>Ceny jsou uvedené za dům v základní variantě včetně pozemku a DPH. Další varianty dokončení najdete v katalogu standardů. Cena neobsahuje provizi realitní kanceláře 2 %.</p></div>
+  <div class="houses rv" id="houseGrid"></div>
+</div></section>
+
+<!-- LOCATION -->
+<section class="loc sec" id="lokalita"><div class="wrap"><div class="grid">
+  <div class="rv">
+    <div class="eye" style="color:var(--sage)">Lokalita</div>
+    <h2>Klid venkova, <span class="serif">město na dosah</span></h2>
+    <p>Obec Výšovice leží pouhých 10 km od centra Prostějova a má skvělou dostupnost na dálnici. Pozemky splňují veškeré požadavky pro stavbu moderních rodinných domů.</p>
+    <div class="pts">
+      <div class="pt"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>10 km</b><small>do centra Prostějova</small></div></div>
+      <div class="pt"><svg viewBox="0 0 24 24"><path d="M4 17h16M6 17V9l6-4 6 4v8M9 17v-4h6v4"/></svg><div><b>FC Výšovice</b><small>vlastní fotbalový klub</small></div></div>
+      <div class="pt"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><div><b>Dálnice</b><small>skvělá dostupnost z obce</small></div></div>
+      <div class="pt"><svg viewBox="0 0 24 24"><path d="M3 20s4-8 9-8 9 8 9 8M12 12V4M9 6l3-3 3 3"/></svg><div><b>Klidná zóna</b><small>nová zástavba rodinných domů</small></div></div>
+    </div>
+  </div>
+  <div class="loc-map rv">
+    <svg viewBox="0 0 400 400">
+      <rect width="400" height="400" fill="#F0ECE0"/>
+      <path d="M0 150 Q120 130 400 170" stroke="#D7CDB6" stroke-width="22" fill="none"/>
+      <path d="M180 0 Q210 200 150 400" stroke="#D7CDB6" stroke-width="14" fill="none"/>
+      <path d="M0 300 Q200 290 400 320" stroke="#E0D8C6" stroke-width="10" fill="none"/>
+      <g fill="#C7D0B6"><circle cx="70" cy="330" r="40"/><circle cx="330" cy="90" r="46"/><circle cx="60" cy="90" r="26"/></g>
+      <rect x="196" y="176" width="54" height="42" rx="4" fill="#A9803F"/>
+      <circle cx="223" cy="197" r="30" fill="none" stroke="#A9803F" stroke-width="2" opacity=".5"/>
+      <circle cx="223" cy="197" r="46" fill="none" stroke="#A9803F" stroke-width="1.5" opacity=".3"/>
+    </svg>
+    <div class="tag" style="left:50%;top:40%;transform:translate(-50%,-50%);border-color:var(--brass)"><span style="color:var(--brass-d)">◆</span> Domy Výšovice</div>
+    <div class="tag" style="left:14%;bottom:12%">Prostějov 10 km</div>
+    <div class="tag" style="right:10%;top:14%">Dálnice</div>
+  </div>
+</div></div></section>
+
+<!-- STANDARDS -->
+<section class="sec" id="standardy"><div class="wrap">
+  <div class="sh rv"><div class="eye">Standard provedení</div><h2>Kvalita, kterou<br>nevidíte — ale ucítíte</h2></div>
+  <div class="std-banner rv"><img src="img/viz-10.jpg" alt="Vizualizace interiéru domu"><div class="cap"><b>Prostor, který se stane domovem</b><span>Vizualizace interiéru</span></div></div>
+  <div class="std rv">
+    <div class="stdc">
+      <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div>
+      <h3>Konstrukce</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Nosné zdivo z keramických bloků tl. 500 mm</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Podlahové vytápění s tepelným čerpadlem, ohřev vody z fotovoltaiky</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Plastová okna a dveře s izolačním trojsklem</li>
+      </ul>
+    </div>
+    <div class="stdc">
+      <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div>
+      <h3>Pozemek a dispozice</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Výhodně orientované pozemky 870–943 m²</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Dispozice 4+kk, užitná plocha 104 m²</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Kryté stání pro dvě auta a zahrada u každého domu</li>
+      </ul>
+    </div>
+    <div class="stdc">
+      <div class="ic"><svg viewBox="0 0 24 24"><path d="m12 20 7-14H5z"/></svg></div>
+      <h3>Na míru vám</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Tři varianty dokončení, od hrubé stavby po dům na klíč</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Úpravy podle vašich požadavků</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Vzorky materiálů k vidění v naší kanceláři</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- FINANCE -->
+<section class="fin"><div class="wrap"><div class="grid">
+  <div class="rv">
+    <div class="eye">Financování</div>
+    <h2>Pomůžeme vám<br>s <span class="serif">hypotékou</span></h2>
+    <p>Nemáte-li finanční hotovost, není to překážka. S naším partnerem vám pomůžeme obstarat finanční prostředky. Hypoteční specialista s vámi projde všechny možnosti, od stavebního spoření a hypotečního úvěru až po pojištění.</p>
+    <a href="#kontakt" class="btn btn-b">Chci poradit s financováním</a>
+  </div>
+  <div class="box rv">
+    <div class="eye" style="color:var(--brass)">Cena domu</div>
+    <div class="big">od 5,49 mil. Kč</div>
+    <p>za dům v základní variantě včetně pozemku a DPH. Na financování vám připravíme řešení na míru.</p>
+    <hr>
+    <div class="big" style="font-size:clamp(1.8rem,3vw,2.6rem)">3 varianty</div>
+    <p>dokončení: hrubá stavba, stavba před dokončením (+ 1 000 000 Kč) nebo dům na klíč (+ 1 500 000 Kč).</p>
+  </div>
+</div></div></section>
+
+<!-- CONTACT -->
+<section class="ct sec" id="kontakt"><div class="wrap"><div class="grid">
+  <div class="rv">
+    <div class="eye">Kontakt</div>
+    <h2>Zajímá vás <span class="serif">konkrétní dům?</span></h2>
+    <p class="lead">Napište nám nezávaznou poptávku nebo rovnou zavolejte. Ozveme se s detaily, cenami a termínem prohlídky.</p>
+    <div class="info">
+      <a href="tel:+420777619939"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a14 14 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div>+420 777 619 939<small>Ing. David Foretek, prodej zajišťuje CM Reality</small></div></a>
+      <a href="mailto:foretek@cmreality.cz"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div>foretek@cmreality.cz<small>napište nám kdykoliv</small></div></a>
+      <div><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg><div>Mlýnská 904/30, 796 01 Prostějov<small>Progress Project s.r.o.</small></div></div>
+    </div>
+  </div>
+  <form class="form rv" onsubmit="return false">
+    <div class="fr">
+      <div><label>Jméno a příjmení</label><input type="text" placeholder="Jan Novák"></div>
+      <div><label>Telefon</label><input type="tel" placeholder="+420"></div>
+    </div>
+    <div class="full"><label>E-mail</label><input type="email" placeholder="jan@email.cz"></div>
+    <div class="full"><label>Dům, který vás zajímá</label>
+      <select><option>Nevím, poraďte mi</option><option>Dům 402 — 4+kk</option><option>Dům 403 — 4+kk</option><option>Dům 404 — 4+kk</option><option>Dům 405 — 4+kk</option><option>Dům 406 — 4+kk</option><option>Dům 407 — 4+kk</option><option>Dům 408 — 4+kk</option><option>Více domů</option></select></div>
+    <div class="full"><label>Zpráva</label><textarea rows="4" placeholder="Rád bych se dozvěděl více o…"></textarea></div>
+    <button class="btn btn-b">Odeslat nezávaznou poptávku</button>
+    <small>Odesláním souhlasíte se zpracováním osobních údajů za účelem vyřízení poptávky.</small>
+  </form>
+</div></div></section>
+
+<!-- FOOTER -->
+<footer class="ft"><div class="wrap">
+  <div class="cols">
+    <div class="about">
+      <div class="fbrand"><svg class="mk" style="width:42px;height:42px" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="6" fill="#211d18"/><path d="M12 26 24 15l12 11v9a1 1 0 0 1-1 1h-7v-8h-8v8h-7a1 1 0 0 1-1-1z" fill="none" stroke="#A9803F" stroke-width="2.2" stroke-linejoin="round"/></svg><span class="nm"><b>Domy Výšovice</b><span>Progress Project</span></span></div>
+      <p>Zděné nízkoenergetické rodinné domy v klidné lokalitě 10 km od Prostějova.</p>
+      <div class="fdev"><span class="dl">Developer projektu</span><span class="ft-logo"><img src="img/progress-project.png" alt="Progress Project"></span></div>
+    </div>
+    <div><h4>Projekt</h4><a href="#plan">Situační plán</a><a href="#domy">Domy a ceník</a><a href="#lokalita">Lokalita</a><a href="#standardy">Standardy</a><a href="dokumenty/katalog-standardu.pdf">Katalog standardů (PDF)</a><a href="dokumenty/rd-vysovice-4-etapa.pdf">Půdorys a vizualizace (PDF)</a><a href="projekty-eu.html">Projekty podpořené EU</a></div>
+    <div><h4>Kontakt</h4><span class="li">Ing. David Foretek</span><span class="li">Progress Project s.r.o.</span><span class="li">Mlýnská 904/30, 796 01 Prostějov</span><span class="li">+420 777 619 939</span><span class="li">foretek@cmreality.cz</span></div>
+  </div>
+  <div class="bot"><small>© 2026 Progress Project s.r.o. · IČ 28340761 · Domy Výšovice</small><small>Web · StránkyProVás</small></div>
+</div></footer>
+</main>
+
+<script>
+// ---- data domů ----
+var HS=[{"id": 401, "oz": "401", "disp": "4+kk", "uzitna": 104, "pozemek": 883, "cena": 5.49, "stav": "prodano", "foto": "img/k-04.jpg", "plan": true}, {"id": 403, "oz": "403", "disp": "4+kk", "uzitna": 104, "pozemek": 916, "cena": 5.49, "stav": "rezervace", "foto": "img/k-05.jpg", "plan": true}, {"id": 405, "oz": "405", "disp": "4+kk", "uzitna": 104, "pozemek": 900, "cena": 5.49, "stav": "volny", "foto": "img/k-06.jpg", "plan": true}, {"id": 407, "oz": "407", "disp": "4+kk", "uzitna": 104, "pozemek": 910, "cena": 5.49, "stav": "rezervace", "foto": "img/k-08.jpg", "plan": true}, {"id": 402, "oz": "402", "disp": "4+kk", "uzitna": 104, "pozemek": 939, "cena": 5.49, "stav": "volny", "foto": "img/k-02.jpg", "plan": true}, {"id": 404, "oz": "404", "disp": "4+kk", "uzitna": 104, "pozemek": 943, "cena": 5.49, "stav": "volny", "foto": "img/k-01.jpg", "plan": true}, {"id": 406, "oz": "406", "disp": "4+kk", "uzitna": 104, "pozemek": 906, "cena": 5.49, "stav": "volny", "foto": "img/k-03.jpg", "plan": true}, {"id": 408, "oz": "408", "disp": "4+kk", "uzitna": 104, "pozemek": 870, "cena": 5.49, "stav": "volny", "foto": "img/k-14.jpg", "plan": true}];
+var CL={volny:{c:"#4E8C5A",bg:"var(--free-bg)",t:"Volný"},rezervace:{c:"#C4912C",bg:"var(--resv-bg)",t:"Rezervace"},prodano:{c:"#A05548",bg:"var(--sold-bg)",t:"Prodáno"}};
+function czk(m){return (m.toFixed(2).replace('.',','))+" mil. Kč";}
+
+// ---- situační plán (SVG generovaný) ----
+var svg=document.getElementById('siteSvg');
+var parts='';
+// pozadí: zeleň + komunikace
+parts+='<rect width="760" height="460" fill="#EDEFE4"/>';
+parts+='<path d="M0 232 H760" stroke="#D9CFB8" stroke-width="30" fill="none"/>';
+parts+='<path d="M380 0 V232" stroke="#D9CFB8" stroke-width="22" fill="none"/>';
+parts+='<g fill="#C7D0B6" opacity=".8"><circle cx="40" cy="40" r="22"/><circle cx="720" cy="420" r="26"/><circle cx="700" cy="40" r="18"/></g>';
+// rozmístění 12 pozemků (2 řady nad/pod komunikací, 6 ve sloupcích)
+var COLS=Math.ceil(HS.length/2),gapX=16,W=(760-60-(COLS-1)*gapX)/COLS,H=86;
+function lot(x,y,h){
+ var cl=CL[h.stav];
+ return '<g class="plot" data-id="'+h.id+'" tabindex="0">'+
+   '<rect class="lot" x="'+x+'" y="'+y+'" width="'+W+'" height="'+H+'" rx="4" fill="'+cl.c+'"/>'+
+   '<text x="'+(x+W/2)+'" y="'+(y+H/2-4)+'" text-anchor="middle">'+h.oz+'</text>'+
+   '<text x="'+(x+W/2)+'" y="'+(y+H/2+14)+'" text-anchor="middle" font-size="9" font-weight="700" opacity=".9">'+h.disp+'</text>'+
+   '</g>';
+}
+var topRow=HS.slice(0,COLS), botRow=HS.slice(COLS);
+var startX=30;
+topRow.forEach(function(h,i){parts+=lot(startX+i*(W+gapX),40,h);});
+botRow.forEach(function(h,i){parts+=lot(startX+i*(W+gapX),262,h);});
+// vstup/label
+parts+='<text x="380" y="232" fill="#8a8372" font-size="11" font-weight="700" text-anchor="middle" dominant-baseline="middle">PŘÍJEZDOVÁ KOMUNIKACE</text>';
+svg.innerHTML=parts;
+
+// ---- detail panel ----
+var detail=document.getElementById('planDetail');
+function renderDetail(h){
+ var cl=CL[h.stav];
+ var sold=h.stav==="prodano";
+ detail.innerHTML=
+  '<span class="pd-status" style="background:'+cl.bg+';color:'+cl.c+'"><i style="background:'+cl.c+'"></i>'+cl.t+'</span>'+
+  '<h3>Dům č. '+h.oz+'</h3><div class="disp">'+h.disp+' &bull; samostatný rodinný dům</div>'+
+  '<div class="pd-rows">'+
+   '<div class="pd-row"><span>Užitná plocha</span><b>'+h.uzitna+' m²</b></div>'+
+   '<div class="pd-row"><span>Plocha pozemku</span><b>'+h.pozemek+' m²</b></div>'+
+   '<div class="pd-row"><span>Dispozice</span><b>'+h.disp+'</b></div>'+
+   '<div class="pd-row"><span>Standard</span><b>Nízkoenergetický</b></div>'+
+  '</div>'+
+  '<div class="pd-price">'+czk(h.cena)+' <small>vč. pozemku</small></div>'+
+  (sold?'<a class="btn btn-g" style="pointer-events:none;opacity:.6">Dům je prodán</a>':
+        '<a href="#kontakt" class="btn btn-b">Mám zájem o dům č. '+h.oz+'</a>')+
+  '<p class="plan-hint">Kliknutím na jiný pozemek v plánu zobrazíte další dům.</p>';
+}
+function select(id){
+ var h=HS.find(function(x){return x.id==id;});
+ document.querySelectorAll('.plot').forEach(function(p){p.classList.toggle('sel',p.dataset.id==id);});
+ renderDetail(h);
+}
+svg.querySelectorAll('.plot').forEach(function(p){
+ p.addEventListener('click',function(){select(p.dataset.id);});
+ p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();select(p.dataset.id);}});
+});
+select((HS.filter(function(x){return x.stav==="volny";})[0]||HS[0]).id);
+
+// ---- karty domů ----
+document.getElementById('houseGrid').innerHTML=HS.slice().sort(function(a,b){return a.id-b.id;}).map(function(h){
+ var cl=CL[h.stav];var na=h.stav==="prodano";
+ return '<article class="hcard'+(na?' na':'')+'">'+
+  '<div class="vis"><span class="bdg" style="background:'+cl.bg+';color:'+cl.c+'"><i style="background:'+cl.c+'"></i>'+cl.t+'</span>'+
+   '<img src="'+h.foto+'" alt="Rodinný dům č. '+h.oz+'">'+
+   '<span class="no">'+h.oz+'</span></div>'+
+  '<div class="bd"><h3>Dům č. '+h.oz+'</h3><div class="disp">'+h.disp+' &bull; rodinný dům</div>'+
+   '<div class="params"><span>Užitná <b>'+h.uzitna+' m²</b></span><span>Pozemek <b>'+h.pozemek+' m²</b></span></div>'+
+   '<div class="foot"><span class="pr">'+czk(h.cena)+'<small>včetně pozemku</small></span>'+
+    (na?'<span class="go" style="color:var(--ink2)">Prodáno</span>':'<a href="#plan" class="go" onclick="select('+h.id+')">Detail <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>')+
+   '</div></div></article>';
+}).join("");
+
+
+// ---- 3D izometrický model areálu (realistické + variabilní domy) ----
+(function(){
+ var U=34,CELLW=2.3,CELLD=1.85,WH=0.9,GAP=1.35,ROAD=2.8;
+ function iso(gx,gy,gz){return [(gx-gy)*0.866*U,(gx+gy)*0.5*U-gz*U];}
+ function P(a){return a[0].toFixed(1)+","+a[1].toFixed(1);}
+ function pl(arr,fill,extra){var p=arr.map(function(g){return P(iso(g[0],g[1],g[2]||0));}).join(" ");return "<polygon points=\""+p+"\" fill=\""+fill+"\" "+(extra||"")+"/>";}
+ var COLS=Math.ceil(HS.length/2);
+ var houses=[];
+ HS.forEach(function(h,idx){var c=idx%COLS,row=idx<COLS?0:1;var big=true;
+   houses.push({h:h,bx:c*(CELLW+GAP),by:row===0?0:(CELLD+ROAD),row:row,
+     w:big?2.2:1.75,d:big?1.75:1.5,flat:true,garage:true});});
+ var maxX=(COLS-1)*(CELLW+GAP)+CELLW,maxY=CELLD+ROAD+CELLD;
+ var pts=[];
+ [[-1.4,-1.4],[maxX+1.4,-1.4],[maxX+1.4,maxY+1.4],[-1.4,maxY+1.4]].forEach(function(g){pts.push(iso(g[0],g[1],0));});
+ houses.forEach(function(o){pts.push(iso(o.bx+1,o.by+1,WH+1.3));pts.push(iso(o.bx,o.by,0));pts.push(iso(o.bx+CELLW,o.by+CELLD,0));});
+ var xs=pts.map(function(p){return p[0];}),ys=pts.map(function(p){return p[1];});
+ var minX=Math.min.apply(null,xs)-20,maxXX=Math.max.apply(null,xs)+20,minY=Math.min.apply(null,ys)-22,maxYY=Math.max.apply(null,ys)+20;
+ var svg=document.getElementById("isoSvg");
+ svg.setAttribute("viewBox",minX+" "+minY+" "+(maxXX-minX)+" "+(maxYY-minY));
+ var out="";
+ out+=pl([[-1.4,-1.4],[maxX+1.4,-1.4],[maxX+1.4,maxY+1.4],[-1.4,maxY+1.4]],"#CFDDC0");
+ out+=pl([[-1.4,CELLD],[maxX+1.4,CELLD],[maxX+1.4,CELLD+ROAD],[-1.4,CELLD+ROAD]],"#C7BFAD");
+ for(var cx=-1;cx<maxX+1;cx+=1.5){out+=pl([[cx,CELLD+ROAD/2-0.05],[cx+0.8,CELLD+ROAD/2-0.05],[cx+0.8,CELLD+ROAD/2+0.05],[cx,CELLD+ROAD/2+0.05]],"#E8E1D2");}
+ function treeAt(gx,gy,sc){sc=sc||1;var t=iso(gx,gy,1.1*sc),l=iso(gx-0.28*sc,gy,0),r=iso(gx+0.28*sc,gy,0),fb=iso(gx,gy+0.28*sc,0),ft=iso(gx,gy-0.28*sc,0);
+   return "<polygon points=\""+P(t)+" "+P(l)+" "+P(fb)+"\" fill=\"#6E7E5E\"/><polygon points=\""+P(t)+" "+P(fb)+" "+P(r)+"\" fill=\"#59693F\"/><polygon points=\""+P(t)+" "+P(ft)+" "+P(l)+"\" fill=\"#7B8C66\"/>";}
+ out+=treeAt(-0.8,-0.8)+treeAt(maxX+0.8,-0.8)+treeAt(-0.8,maxY+0.8)+treeAt(maxX+0.8,maxY+0.6)+treeAt(maxX/2,-1.1,1.2);
+ function parcel(o){var cl=CL[o.h.stav].c;var tint={volny:"#DCE8D2",rezervace:"#F2E6C8",prodano:"#EAD9D3"}[o.h.stav];
+   var x0=o.bx-GAP/2+0.08,x1=o.bx+CELLW+GAP/2-0.08,y0=o.by-0.45,y1=o.by+CELLD+0.45;
+   if(o.row===0){y1=Math.min(y1,CELLD-0.05);}else{y0=Math.max(y0,CELLD+ROAD+0.05);}
+   return pl([[x0,y0],[x1,y0],[x1,y1],[x0,y1]],tint,"stroke=\""+cl+"\" stroke-width=\"1\" stroke-opacity=\".5\"");}
+ function box(bx,by,w,d,h,topC,eC,sC){
+   function v(x,y,z){return iso(x,y,z);}
+   var A=v(bx,by,h),B=v(bx+w,by,h),C=v(bx+w,by+d,h),D=v(bx,by+d,h);
+   var b0=v(bx+w,by,0),c0=v(bx+w,by+d,0),d0=v(bx,by+d,0);
+   return "<polygon points=\""+P(B)+" "+P(C)+" "+P(c0)+" "+P(b0)+"\" fill=\""+eC+"\"/>"+
+          "<polygon points=\""+P(D)+" "+P(C)+" "+P(c0)+" "+P(d0)+"\" fill=\""+sC+"\"/>"+
+          (topC?"<polygon points=\""+P(A)+" "+P(B)+" "+P(C)+" "+P(D)+"\" fill=\""+topC+"\"/>":"");
+ }
+ function house(o){
+   var w=o.w,d=o.d,cl=CL[o.h.stav].c;
+   var bx=o.bx+(CELLW-w)/2,by=o.by+(CELLD-d)/2;
+   function v(x,y,z){return iso(x,y,z);}
+   var g="";
+   g+=pl([[bx-0.12,by+0.22],[bx+w+0.5,by+0.22],[bx+w+0.5,by+d+0.5],[bx-0.12,by+d+0.5]],"rgba(26,24,19,.13)");
+   // garaz (nizsi pristavek vpravo)
+   if(o.garage){var gw=0.9,gd=1.0,gh=0.6,gbx=bx+w-0.05,gby=by+d-gd;
+     g+=box(gbx,gby,gw,gd,gh,"#DAD2C0","#D7CEBC","#E6E0D2");
+     g+="<polygon points=\""+P(v(gbx,gby+gd,0.05))+" "+P(v(gbx+gw,gby+gd,0.05))+" "+P(v(gbx+gw,gby+gd,0.45))+" "+P(v(gbx,gby+gd,0.45))+"\" fill=\"#8C7F67\"/>";}
+   // zdi
+   g+=box(bx,by,w,d,WH,null,"#E0D7C4","#F1ECDF");
+   // okna + dvere (jiznifasada + vychodni)
+   function qS(x1,x2,z1,z2,col){return "<polygon points=\""+P(v(x1,by+d,z1))+" "+P(v(x2,by+d,z1))+" "+P(v(x2,by+d,z2))+" "+P(v(x1,by+d,z2))+"\" fill=\""+col+"\"/>";}
+   function qE(y1,y2,z1,z2,col){return "<polygon points=\""+P(v(bx+w,y1,z1))+" "+P(v(bx+w,y2,z1))+" "+P(v(bx+w,y2,z2))+" "+P(v(bx+w,y1,z2))+"\" fill=\""+col+"\"/>";}
+   var gl="#52697A",dr="#6B5742";
+   g+=qS(bx+0.2,bx+0.2+w*0.22,0.34,0.64,gl)+qS(bx+w*0.5,bx+w*0.5+w*0.22,0.34,0.64,gl)+qS(bx+w-0.42,bx+w-0.2,0.02,0.7,dr);
+   g+=qE(by+0.28,by+0.28+d*0.26,0.34,0.64,gl)+qE(by+d-0.6,by+d-0.28,0.34,0.64,gl);
+   // strecha
+   if(o.flat){
+     g+="<polygon points=\""+P(v(bx-0.08,by-0.08,WH+0.06))+" "+P(v(bx+w+0.08,by-0.08,WH+0.06))+" "+P(v(bx+w+0.08,by+d+0.08,WH+0.06))+" "+P(v(bx-0.08,by+d+0.08,WH+0.06))+"\" fill=\"#D5CDBA\" stroke=\"#B9B09A\" stroke-width=\"0.8\"/>";
+   } else {
+     var RH=0.62,ym=by+d/2,e=0.14,R1=v(bx,ym,WH+RH),R2=v(bx+w,ym,WH+RH);
+     g+="<polygon points=\""+P(v(bx-e,by+d+e,WH-0.04))+" "+P(v(bx+w+e,by+d+e,WH-0.04))+" "+P(R2)+" "+P(R1)+"\" fill=\"#3C3832\"/>";
+     g+="<polygon points=\""+P(v(bx+w,by,WH))+" "+P(v(bx+w,by+d,WH))+" "+P(R2)+"\" fill=\"#2D2A25\"/>";
+     g+="<line x1=\""+R1[0].toFixed(1)+"\" y1=\""+R1[1].toFixed(1)+"\" x2=\""+R2[0].toFixed(1)+"\" y2=\""+R2[1].toFixed(1)+"\" stroke=\"#514d44\" stroke-width=\"1.3\"/>";
+   }
+   // prijezd + stromek
+   g+=pl([[bx+w-0.5,by+d+0.05],[bx+w+0.05,by+d+0.05],[bx+w+0.05,by+d+0.4],[bx+w-0.5,by+d+0.4]],"#CFC7B4");
+   g+=treeAt(bx+0.22,by+d+0.26,0.62);
+   // spendlik
+   var topZ=o.flat?WH+0.6:WH+1.1;var pin=v(bx+w/2,by+d/2,topZ);
+   g+="<g style=\"pointer-events:none\"><line x1=\""+pin[0].toFixed(1)+"\" y1=\""+(pin[1]+9).toFixed(1)+"\" x2=\""+pin[0].toFixed(1)+"\" y2=\""+(pin[1]+2).toFixed(1)+"\" stroke=\""+cl+"\" stroke-width=\"2\"/><circle cx=\""+pin[0].toFixed(1)+"\" cy=\""+pin[1].toFixed(1)+"\" r=\"12\" fill=\"#fff\" stroke=\""+cl+"\" stroke-width=\"2.6\"/><text x=\""+pin[0].toFixed(1)+"\" y=\""+(pin[1]+4).toFixed(1)+"\" text-anchor=\"middle\" font-family=\"Helvetica\" font-weight=\"800\" font-size=\"11\" fill=\""+cl+"\" style=\"font-size:9px\">"+o.h.oz+"</text></g>";
+   return "<g class=\"iso-house\" data-id=\""+o.h.id+"\" tabindex=\"0\">"+g+"</g>";
+ }
+ houses.sort(function(a,b){return (a.bx+a.by)-(b.bx+b.by);});
+ houses.forEach(function(o){out+=parcel(o);});
+ houses.forEach(function(o){out+=house(o);});
+ svg.innerHTML=out;
+ var stage=document.getElementById("isoStage"),tip=document.getElementById("isoTip");
+ function showTip(h){var cl=CL[h.stav];tip.innerHTML="<span class=\"st\" style=\"background:"+cl.c+"\"></span><b>Dům č. "+h.oz+"</b> &bull; "+h.disp+" &bull; "+(h.stav==="prodano"?"Prodáno":czk(h.cena));tip.style.opacity=1;}
+ stage.addEventListener("mousemove",function(e){var r=stage.getBoundingClientRect();tip.style.left=(e.clientX-r.left)+"px";tip.style.top=(e.clientY-r.top)+"px";});
+ svg.querySelectorAll(".iso-house").forEach(function(g){
+   var h=HS.find(function(x){return x.id==g.dataset.id;});
+   g.addEventListener("mouseenter",function(){showTip(h);});
+   g.addEventListener("mouseleave",function(){tip.style.opacity=0;});
+   g.addEventListener("click",function(){select(g.dataset.id);document.getElementById("plan").scrollIntoView({behavior:"smooth",block:"start"});});
+   g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();select(g.dataset.id);document.getElementById("plan").scrollIntoView({behavior:"smooth"});}});
+ });
+})();
+
+// reveal
+var burger=document.getElementById("burger"),mnav=document.getElementById("mnav"),mnavX=document.getElementById("mnavX");
+function mopen(o){mnav.classList.toggle("open",o);document.body.style.overflow=o?"hidden":"";}
+burger.addEventListener("click",function(){mopen(true);});
+mnavX.addEventListener("click",function(){mopen(false);});
+mnav.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){mopen(false);});});
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target);}})},{threshold:.1});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+</script>
