@@ -1,0 +1,87 @@
+/* Doplňky k základnímu vzhledu (site.css): části, které původní návrh neměl. Drží se jeho barev, písma a karet. */
+[hidden]{display:none!important}
+:focus-visible{outline:2.5px solid var(--brass);outline-offset:3px}
+.brand-logo{height:44px;width:auto;display:block}
+.ft .brand-logo{filter:brightness(0) invert(1);opacity:.92}
+.ft .bot a{text-decoration:underline;opacity:.8}
+.mezititul{font-size:clamp(1.4rem,2.2vw,1.9rem);letter-spacing:-.02em;line-height:1.15;margin:clamp(40px,5vw,64px) 0 20px}
+.prazdno{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:28px;color:var(--ink2);max-width:44em}
+
+/* o projektu */
+.op{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.op-fakta{display:flex;gap:clamp(18px,3vw,44px);flex-wrap:wrap;margin-bottom:clamp(26px,3vw,40px)}
+.op-fakta .fact{border-left:2px solid var(--brass);padding-left:16px}
+.op-fakta .n{font-family:var(--fd);font-weight:800;font-size:clamp(1.5rem,2.4vw,2.1rem);letter-spacing:-.02em;line-height:1.1}
+.op-fakta small{color:var(--ink2);font-size:.84rem}
+.op-karty{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.op-karty .stdc p,.varianty .stdc p{color:var(--ink2);font-size:.93rem;line-height:1.6}
+
+/* detail domu */
+.pd-popis{color:var(--ink2);font-size:.92rem;margin:-8px 0 16px}
+.pd-price small{display:block;margin-top:2px}
+.pd-pudorys{display:inline-flex;align-items:center;gap:7px;font-size:.86rem;font-weight:700;color:var(--brass-d);margin:-6px 0 18px}
+.plan.bez-planu .grid{grid-template-columns:minmax(0,560px)}
+.cenik tbody tr.sel{background:var(--brass-bg)}
+
+/* ceník */
+.cenik-wrap{overflow-x:auto;background:var(--white);border:1px solid var(--line);border-radius:8px;box-shadow:var(--sh)}
+.cenik{width:100%;border-collapse:collapse;font-size:.95rem;min-width:680px}
+.cenik th{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);font-weight:700;text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);background:var(--paper);white-space:nowrap}
+.cenik td{padding:15px 18px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+.cenik tbody tr:last-child td{border-bottom:0}
+.cenik tbody tr{cursor:pointer;transition:background .15s}
+.cenik tbody tr:hover{background:var(--brass-bg)}
+.cenik .r{text-align:right}
+.cenik td b,.cenik .cena{font-family:var(--fd);font-weight:800}
+.cenik td b{font-size:1.06rem}
+.cenik tr.na td{color:var(--ink2)}
+.cenik tr.na .cena{font-weight:500}
+.cenik .stav{display:inline-flex;align-items:center;gap:7px;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:5px 11px;border-radius:999px}
+.cenik .stav i{width:8px;height:8px;border-radius:50%}
+.cenik-pozn{margin:18px 0 0;padding-left:1.1em;color:var(--ink2);font-size:.86rem}
+.cenik-pozn li{margin-bottom:4px}
+.varianty .vc{font-family:var(--fd);font-weight:800;color:var(--brass-d);font-size:1.3rem;letter-spacing:-.01em;margin-bottom:8px}
+
+/* lokalita */
+.loc-foto{margin:clamp(28px,4vw,48px) auto 0;max-width:1000px}
+
+/* standardy a dokumenty */
+.std-seznam{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 clamp(24px,4vw,56px);background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px clamp(18px,2.4vw,30px)}
+.std-seznam div{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.std-seznam dt{color:var(--ink2)}
+.std-seznam dd{margin:0;font-family:var(--fd);font-weight:800;text-align:right}
+.std-pozn{color:var(--ink2);font-size:.84rem;margin-top:22px;max-width:60em}
+.dokumenty{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.dok{display:flex;align-items:center;gap:14px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:16px 18px;transition:.2s}
+.dok:hover{border-color:var(--brass);transform:translateY(-2px);box-shadow:var(--sh)}
+.dok svg{width:28px;height:28px;flex:0 0 auto;fill:none;stroke:var(--brass-d);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.dok b{display:block;font-size:.95rem;line-height:1.3}
+.dok small{color:var(--ink2);font-size:.78rem}
+
+/* formulář */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-stav{margin-top:14px;padding:12px 14px;border-radius:6px;font-size:.92rem;font-weight:600}
+.form-stav.ok{background:#E4F0E5;color:#2F6B3B}
+.form-stav.chyba{background:#EFE0DC;color:#8A3B2E}
+.form small a{text-decoration:underline}
+
+/* doplňková stránka */
+.stranka{padding:clamp(40px,6vw,90px) 0}
+.stranka .obsah{max-width:46em}
+.stranka h1{font-size:clamp(2rem,4vw,3rem);margin-bottom:28px}
+.stranka h2{font-size:1.35rem;letter-spacing:-.01em;line-height:1.25;margin:38px 0 12px}
+.stranka p{margin-bottom:14px;color:#3d382d}
+.stranka .zpet{display:inline-block;margin-bottom:26px;font-weight:700;color:var(--brass-d)}
+
+/* souhlas s měřením */
+.cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:150;max-width:560px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:10px;box-shadow:var(--sh-lg);padding:18px 20px;display:grid;gap:14px}
+.cookie div{display:flex;gap:10px;justify-content:flex-end}
+.cookie .btn{padding:.7em 1.2em;font-size:.86rem}
+
+@media (prefers-reduced-motion:reduce){
+  .kb-slide{animation:none!important}
+  .kb-slide:first-child{opacity:1!important}
+  .iso-house,.dok,.hcard,.btn{transition:none!important}
+  .iso-house:hover{transform:none}
+  html{scroll-behavior:auto}
+}
