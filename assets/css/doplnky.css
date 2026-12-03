@@ -9,12 +9,26 @@
 
 /* o projektu */
 .op{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.op-fakta{display:flex;gap:clamp(18px,3vw,44px);flex-wrap:wrap;margin-bottom:clamp(26px,3vw,40px)}
+.op-grid,.sit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.op .sh,.situace .sh{margin-bottom:0}
+.op-fakta{display:flex;gap:clamp(16px,2.4vw,36px);flex-wrap:wrap;margin-top:clamp(26px,3vw,40px)}
 .op-fakta .fact{border-left:2px solid var(--brass);padding-left:16px}
-.op-fakta .n{font-family:var(--fd);font-weight:800;font-size:clamp(1.5rem,2.4vw,2.1rem);letter-spacing:-.02em;line-height:1.1}
+.op-fakta .n{font-family:var(--fd);font-weight:800;font-size:clamp(1.5rem,2.2vw,2rem);letter-spacing:-.02em;line-height:1.1}
 .op-fakta small{color:var(--ink2);font-size:.84rem}
-.op-karty{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.op-foto{border-radius:12px;overflow:hidden;box-shadow:var(--sh-lg);aspect-ratio:4/3;background:var(--sand)}
+.op-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.reseni{background:var(--bone)}
+.op-karty{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .op-karty .stdc p,.varianty .stdc p{color:var(--ink2);font-size:.93rem;line-height:1.6}
+
+/* situace */
+.situace{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.situace .btn{margin-top:clamp(24px,3vw,36px)}
+.sit-vykres{margin:0;background:var(--white);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh-lg);padding:clamp(10px,1.6vw,22px)}
+.sit-vykres img{width:100%;height:auto;display:block}
+.sit-vykres a{display:block;cursor:zoom-in}
+.sit-vykres figcaption{color:var(--ink2);font-size:.82rem;text-align:center;padding-top:10px;border-top:1px solid var(--line);margin-top:6px}
+@media (max-width:900px){.op-grid,.sit-grid{grid-template-columns:1fr}}
 
 /* detail domu */
 .pd-popis{color:var(--ink2);font-size:.92rem;margin:-8px 0 16px}
@@ -42,8 +56,6 @@
 .cenik-pozn li{margin-bottom:4px}
 .varianty .vc{font-family:var(--fd);font-weight:800;color:var(--brass-d);font-size:1.3rem;letter-spacing:-.01em;margin-bottom:8px}
 
-/* lokalita */
-.loc-foto{margin:clamp(28px,4vw,48px) auto 0;max-width:1000px}
 
 /* standardy a dokumenty */
 .std-seznam{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 clamp(24px,4vw,56px);background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px clamp(18px,2.4vw,30px)}
